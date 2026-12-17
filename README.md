@@ -213,7 +213,7 @@ Open `https://panel.example.com`. The panel should load normally through Cloudfl
 ## 🙌 Credits
 
 - Based on the original guide by [coderypro](https://github.com/coderypro/Pterodactyl-cloudflare-protection).
-- Rewritten, corrected, and maintained by **[mkdev](https://github.com/mk-pioneer)** ✨
+- Rewritten, corrected, and maintained by **[mkdev](https://github.com/mkdevzz)** ✨
 
 ## 📄 License
 
@@ -221,4 +221,4 @@ Released under the [MIT License](LICENSE). *(Check the original repo's license b
 
 ---
 
-<p align="center">Made with ☕ by <a href="https://github.com/mk-pioneer">mkdev</a></p>
+<p align="center">Made with ☕ by <a href="https://github.com/mkdevzz">mkdev</a></p>
